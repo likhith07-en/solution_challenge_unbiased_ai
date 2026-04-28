@@ -1,0 +1,11 @@
+age,gender,race,income,credit_score,loan_amount,approved
+25,Female,Black,45000,620,10000,0
+40,Male,White,85000,750,25000,1
+30,Male,Hispanic,55000,680,15000,0
+55,Female,White,95000,780,30000,1
+28,Male,Asian,65000,710,20000,1
+35,Female,Hispanic,48000,640,12000,0
+45,Male,Black,70000,720,22000,1
+32,Female,White,80000,760,18000,1
+50,Male,White,110000,810,40000,1
+27,Female,Asian,60000,690,16000,1

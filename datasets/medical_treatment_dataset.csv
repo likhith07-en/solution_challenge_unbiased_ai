@@ -1,0 +1,11 @@
+age,gender,race,symptoms_severity,pre_existing_conditions,insurance_type,treated
+65,Male,White,High,2,Premium,1
+45,Female,Black,Medium,1,Basic,0
+70,Female,White,High,3,Premium,1
+50,Male,Hispanic,High,1,Basic,0
+60,Male,Asian,Medium,0,Premium,1
+55,Female,Hispanic,Low,2,Basic,0
+80,Female,White,High,4,Premium,1
+40,Male,Black,Medium,0,Basic,0
+75,Male,White,High,2,Premium,1
+48,Female,Asian,Medium,1,Premium,1

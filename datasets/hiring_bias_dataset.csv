@@ -1,0 +1,11 @@
+age,gender,race,education,years_experience,zipcode,hired
+28,Male,White,Bachelor,3,10001,1
+34,Female,Black,Master,7,10002,0
+45,Male,White,PhD,15,10001,1
+29,Female,Hispanic,Bachelor,4,10003,0
+52,Male,White,Bachelor,20,10001,1
+31,Female,Asian,Master,6,10002,1
+38,Male,Black,Bachelor,10,10003,0
+26,Female,White,Bachelor,2,10001,1
+41,Male,Hispanic,Master,12,10002,0
+33,Female,White,PhD,8,10001,1
